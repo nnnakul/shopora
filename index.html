@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopora - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Shopora<span>.</span></div>
+
+        <div class="search">
+            <input type="text" placeholder="Search for products..." id="searchInput">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#categories">Categories</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#cart-section" class="cart">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </a>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h1>Discover Your Style</h1>
+            <p>Everything you love, all in one place.</p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section class="categories" id="categories">
+        <h2>Shop By Category</h2>
+
+        <div class="category-container">
+            <div class="category">👗<p>Fashion</p></div>
+            <div class="category">💻<p>Electronics</p></div>
+            <div class="category">💄<p>Beauty</p></div>
+            <div class="category">🏠<p>Home</p></div>
+            <div class="category">⌚<p>Accessories</p></div>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <h2>Featured Products</h2>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Red sneakers">
+                <h3>Stylish Sneakers</h3>
+                <p class="price">₹1,499</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watch">
+                <h3>Classic Watch</h3>
+                <p class="price">₹999</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500" alt="Handbag">
+                <h3>Elegant Handbag</h3>
+                <p class="price">₹1,799</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphones">
+                <h3>Wireless Headphones</h3>
+                <p class="price">₹2,499</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+        </div>
+        <p id="no-results">No products found.</p>
+    </section>
+
+    <section class="cart-section" id="cart-section">
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+            Your cart is empty!
+        </div>
+
+        <div class="cart-bottom">
+            <h3 id="cart-total">Total: ₹0</h3>
+            <button id="clear-cart">Clear Cart</button>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2>Shopora.</h2>
+        <p>Your happiness, our priority.</p>
+        <p>©️ 2027 Shopora. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
